@@ -13,7 +13,7 @@ const cardData = {
   ]
 };
 
-var flipGrid = document.getElementById("flip-grid");
+const flipGrid = document.getElementById("flip-grid");
 if (flipGrid) {
   cardData.reasons.forEach((item) => {
     const card = document.createElement("div");
