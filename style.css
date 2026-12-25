@@ -302,7 +302,7 @@ body {
 
 .flip-card {
   perspective: 900px;
-  height: 170px;
+  min-height: 230px;
   cursor: pointer;
 }
 
@@ -342,6 +342,17 @@ body {
   background: #fffdf5;
   color: #3a2352;
   transform: rotateY(180deg);
-  font-size: 0.98rem;
-  line-height: 1.45;
+  font-size: 0.92rem;
+  line-height: 1.4;
+  padding: 16px;
+  overflow-y: auto;
 }
+
+@media (max-width: 520px) {
+  .flip-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+ 
