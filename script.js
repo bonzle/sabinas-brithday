@@ -13,7 +13,7 @@ const cardData = {
   ]
 };
 
-const flipGrid = document.getElementById("flip-grid");
+var flipGrid = document.getElementById("flip-grid");
 if (flipGrid) {
   cardData.reasons.forEach((item) => {
     const card = document.createElement("div");
@@ -29,8 +29,8 @@ if (flipGrid) {
   });
 }
 
-const canvas = document.getElementById("confetti-canvas");
-const ctx = canvas ? canvas.getContext("2d") : null;
+var canvas = document.getElementById("confetti-canvas");
+var ctx = canvas ? canvas.getContext("2d") : null;
 let particles = [];
 
 function resizeCanvas() {
@@ -98,7 +98,7 @@ candles.forEach((candle) => {
     candle.classList.add("out");
     const allOut = [...candles].every((c) => c.classList.contains("out"));
     if (allOut) {
-      if (cakeHint) cakeHint.textContent = "All candles blown out!";
+      if (cakeHint) cakeHint.textContent = "you did it boom shakalaka";
       launchConfetti(120);
 
       // Show full-screen image + cake overlay
@@ -110,7 +110,7 @@ candles.forEach((candle) => {
         setTimeout(() => {
           surpriseImageBox.classList.remove("show");
           setTimeout(() => surpriseImageBox.classList.add("hidden"), 600);
-        }, 5000);
+        }, 1500);
       }
     }
   });
