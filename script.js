@@ -9,7 +9,7 @@ const cardData = {
       back: "Aitha Arvathi says...“CAUSE ITS YOUR BIRTHDAY AND WE LOVE YOU HAVE A SUPER SWEET 16 SABINA”"
     },
     { front: "reason numba three", back: "Tr. Mumina says...\"I’m glad to have the opportunity to get to know you since you were 12, 13, 14, 15 and now 16! You’re really fun to listen to especially when you get really excited about crochet or some other random fact or life lessons. May Allah allow you to use your pure soul to do greater things than you ever imagined!\"" },
-    { front: "reason numba four", back: "blank" }
+    { front: "reason numba four", back: "Omina says...\"Hi Sabina, love you!\" and \"You have the sweetest smile in a room\"" }
   ]
 };
 
