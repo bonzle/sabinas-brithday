@@ -7,57 +7,59 @@
   <link rel="stylesheet" href="./style.css" />
 </head>
 <body>
-<div id="landing" class="landing-screen">
-  <div class="gift-wrapper" id="open-gift">
-    <div class="gift-lid">
-      <div class="bow"></div>
-    </div>
-    <div class="gift-box">
-      <div class="ribbon-vertical"></div>
-    </div>
-  </div>
-  <h1 class="landing-title">surprise surprise surprise</h1>
-  <p class="landing-subtitle">click click click</p>
-</div>
+  <canvas id="confetti-canvas"></canvas>
 
-<!-- Main Birthday Card -->
-<main id="card" class="card-container hidden">
-  <header class="hero">
-    <h1 class="headline">happy borday <span>sabinaaaa</span></h1>
-  </header>
-
-  <!-- Interactive Cake -->
-  <section class="cake-section">
-    <h2 class="section-heading">make your wiiiiishhh (won't come true)</h2>
-    <p class="hint" id="cake-hint">gotta click each candle to blow it out</p>
-    <div class="cake">
-      <div class="candles" id="candles-container">
-        <div class="candle"><div class="flame"></div></div>
-        <div class="candle"><div class="flame"></div></div>
-        <div class="candle"><div class="flame"></div></div>
-        <div class="candle"><div class="flame"></div></div>
-        <div class="candle"><div class="flame"></div></div>
+  <div id="landing" class="landing-screen">
+    <div class="gift-wrapper" id="open-gift">
+      <div class="gift-lid">
+        <div class="bow"></div>
       </div>
-      <div class="icing"></div>
-      <div class="cake-layer top"></div>
-      <div class="cake-layer bottom"></div>
-      <div class="plate"></div>
+      <div class="gift-box">
+        <div class="ribbon-vertical"></div>
+      </div>
     </div>
-  </section>
+    <h1 class="landing-title">surprise surprise surprise</h1>
+    <p class="landing-subtitle">click click click</p>
+  </div>
 
-  <!-- Flip Cards -->
-  <section class="cards-section">
-    <h2 class="section-heading">why i wasted my time making this</h2>
-    <p class="hint">tap to flip</p>
-    <div class="flip-grid" id="flip-grid"></div>
-  </section>
-</main>
+  <!-- Main Birthday Card -->
+  <main id="card" class="card-container hidden">
+    <header class="hero">
+      <h1 class="headline">happy borday <span>sabinaaaa</span></h1>
+    </header>
 
-<!-- Full-Screen Surprise Overlay -->
-<div id="surprise-image-box" class="surprise-overlay hidden">
-  <img id="surprise-image" src="https://raw.githubusercontent.com/bonzle/sabina/main/Screenshot 2026-12-24 215403.png" alt="Birthday Surprise!" />
-  <div class="held-cake">🎂</div>
-</div>r canvas, #landing, #card, and #surprise-image-box code here -->
+    <!-- Interactive Cake -->
+    <section class="cake-section">
+      <h2 class="section-heading">make your wiiiiishhh (won't come true)</h2>
+      <p class="hint" id="cake-hint">gotta click each candle to blow it out</p>
+      <div class="cake">
+        <div class="candles" id="candles-container">
+          <div class="candle"><div class="flame"></div></div>
+          <div class="candle"><div class="flame"></div></div>
+          <div class="candle"><div class="flame"></div></div>
+          <div class="candle"><div class="flame"></div></div>
+          <div class="candle"><div class="flame"></div></div>
+        </div>
+        <div class="icing"></div>
+        <div class="cake-layer top"></div>
+        <div class="cake-layer bottom"></div>
+        <div class="plate"></div>
+      </div>
+    </section>
+
+    <!-- Flip Cards -->
+    <section class="cards-section">
+      <h2 class="section-heading">just a lil something for you</h2>
+      <p class="hint">tap to flip</p>
+      <div class="flip-grid" id="flip-grid"></div>
+    </section>
+  </main>
+
+  <!-- Full-Screen Surprise Overlay -->
+  <div id="surprise-image-box" class="surprise-overlay hidden">
+    <img id="surprise-image" src="https://raw.githubusercontent.com/bonzle/sabina/main/Screenshot%202026-12-24%20215403.png" alt="Birthday Surprise!" />
+    <div class="held-cake">🎂</div>
+  </div>
 
   <script src="./script.js"></script>
 </body>
